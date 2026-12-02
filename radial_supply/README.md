@@ -6,6 +6,7 @@ New apartment deliveries within a scaled radius of each REIT's own communities, 
 |---|---|
 | `radial_deliveries_pct_of_local_stock_by_quarter.csv` | Deliveries in the quarter as % of local apartment stock, by company (wide) |
 | `radial_deliveries_units_per_community_by_quarter.csv` | Units delivered nearby per community in the quarter, by company (wide) |
+| `radial_deliveries_total_units_by_quarter.csv` | Total units delivered within any of the company's community radii in the quarter, each project counted once (wide) |
 | `radial_deliveries_by_company_quarter_long.csv` | Both measures in long form, with community counts and actual/forecast flag |
 
 Companies: VMRK (Vivmark Residential, with legacy AvalonBay and legacy Equity Residential communities also shown separately), ESS, UDR, CPT, MAA.
@@ -19,6 +20,7 @@ Companies: VMRK (Vivmark Residential, with legacy AvalonBay and legacy Equity Re
 - **Quarters:** 1Q23–3Q26 are completed deliveries; 4Q26–4Q27 are forecast. Later forecast quarters are likely understated, as projects not yet started are not in the pipeline.
 
 ## Caveats
+- **Total units vs % of local stock can move in opposite directions.** Total units count each project once across the whole footprint, so they are dominated by the largest-volume metros and scale with footprint size. The % series weights each region by same-store NOI share. Example: VMRK's total nearby units fall about 10% in 2027 (NY/NJ and Los Angeles decline), while its NOI-weighted share of local stock edges up (Seattle, Boston and Northern California rise). Use the % series to compare companies.
 - Forecast timing for individual large projects drives some regions (for example, Seattle: a 927-unit tower is modelled as 50% in April 2027 and 50% in August 2027).
 - Annual sums of quarters differ slightly from trailing-twelve-month figures quoted elsewhere because the 12-month windows differ.
 - Source data: CoStar property data; Company filings (3Q26 same-store NOI by region).
