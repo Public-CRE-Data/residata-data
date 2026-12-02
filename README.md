@@ -1,5 +1,7 @@
 # residata-data
 
+**Nearby supply by company:** quarterly apartment deliveries near each REIT's communities, see [`radial_supply/`](radial_supply/).
+
 Weekly asking-rent, concession and net-effective-rent data for US apartment and single-family-rental REITs (AMH, AVB, CPT, EQR, ESS, INVH, MAA, UDR), updated every Sunday.
 
 | Folder | Contents |
